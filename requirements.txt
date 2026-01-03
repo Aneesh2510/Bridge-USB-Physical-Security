@@ -1,0 +1,12 @@
+customtkinter
+wmi
+pywin32
+psutil
+bcrypt
+pillow
+scikit-learn
+pandas
+numpy
+regex
+secure-smtplib
+sendgrid

@@ -1,0 +1,40 @@
+2026-01-02 19:19:32,985 - BridgeSecurity - INFO - Seeded default admin user.
+2026-01-02 19:19:33,335 - BridgeSecurity - INFO - Seeded default standard user.
+2026-01-02 19:19:45,397 - BridgeSecurity - WARNING - SMTP not configured. OTP will be logged to console.
+2026-01-02 19:21:31,384 - BridgeSecurity - WARNING - SMTP not configured. OTP will be logged to console.
+2026-01-02 19:21:59,273 - BridgeSecurity - WARNING - SMTP not configured. OTP will be logged to console.
+2026-01-02 19:22:06,809 - BridgeSecurity - INFO - USB Monitor started.
+2026-01-02 19:22:06,890 - BridgeSecurity - INFO - Listening for USB events...
+2026-01-02 19:22:10,536 - BridgeSecurity - ERROR - Failed to change USB status: Access Denied. Run as Admin.
+2026-01-02 19:22:14,085 - BridgeSecurity - ERROR - Failed to change USB status: Access Denied. Run as Admin.
+2026-01-02 19:22:25,004 - BridgeSecurity - ERROR - Failed to change USB status: Access Denied. Run as Admin.
+2026-01-02 19:22:29,338 - BridgeSecurity - ERROR - Failed to change USB status: Access Denied. Run as Admin.
+2026-01-02 19:24:51,240 - BridgeSecurity - WARNING - SMTP not configured. OTP will be logged to console.
+2026-01-02 19:25:13,657 - BridgeSecurity - INFO - USB Monitor started.
+2026-01-02 19:25:13,703 - BridgeSecurity - INFO - Listening for USB events...
+2026-01-02 19:25:15,439 - BridgeSecurity - INFO - USB Ports DISABLED successfully.
+2026-01-02 19:25:17,435 - BridgeSecurity - INFO - USB Ports ENABLED successfully.
+2026-01-02 19:25:18,814 - BridgeSecurity - INFO - USB Ports DISABLED successfully.
+2026-01-02 19:25:37,255 - BridgeSecurity - INFO - USB Inserted: F:
+2026-01-02 19:25:41,667 - BridgeSecurity - INFO - USB Ports ENABLED successfully.
+2026-01-02 19:25:42,942 - BridgeSecurity - INFO - USB Ports DISABLED successfully.
+2026-01-02 19:25:53,653 - BridgeSecurity - INFO - USB Removed: F:
+2026-01-02 19:26:07,043 - BridgeSecurity - INFO - USB Ports ENABLED successfully.
+2026-01-02 19:26:30,552 - BridgeSecurity - INFO - USB Inserted: F:
+2026-01-02 19:26:51,116 - BridgeSecurity - INFO - USB Ports DISABLED successfully.
+2026-01-02 19:26:59,249 - BridgeSecurity - INFO - USB Removed: F:
+2026-01-02 19:27:09,424 - BridgeSecurity - INFO - USB Ports ENABLED successfully.
+2026-01-02 19:27:17,738 - BridgeSecurity - INFO - USB Inserted: F:
+2026-01-02 19:27:21,769 - BridgeSecurity - INFO - USB Ports DISABLED successfully.
+2026-01-02 19:27:23,916 - BridgeSecurity - INFO - USB Removed: F:
+2026-01-02 19:28:12,442 - BridgeSecurity - WARNING - SMTP not configured. OTP will be logged to console.
+2026-01-02 19:28:20,747 - BridgeSecurity - INFO - USB Monitor started.
+2026-01-02 19:28:20,794 - BridgeSecurity - INFO - Listening for USB events...
+2026-01-02 19:28:22,526 - BridgeSecurity - INFO - USB Ports ENABLED successfully.
+2026-01-02 19:28:26,965 - BridgeSecurity - INFO - USB Inserted: F:
+2026-01-02 19:28:42,917 - BridgeSecurity - INFO - USB Monitor started.
+2026-01-02 19:28:42,966 - BridgeSecurity - INFO - Listening for USB events...
+2026-01-02 19:42:07,367 - BridgeSecurity - INFO - OTP sent successfully to admin@example.com
+2026-01-02 19:46:04,466 - BridgeSecurity - INFO - OTP sent successfully to aneeshprabu2510@gmail.com
+2026-01-02 19:46:20,667 - BridgeSecurity - INFO - USB Monitor started.
+2026-01-02 19:46:20,732 - BridgeSecurity - INFO - Listening for USB events...

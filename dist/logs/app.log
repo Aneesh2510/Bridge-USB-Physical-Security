@@ -1,0 +1,9 @@
+2026-01-02 19:53:52,403 - BridgeSecurity - INFO - Seeded default admin user.
+2026-01-02 19:53:52,924 - BridgeSecurity - INFO - Seeded default standard user.
+2026-01-02 19:54:05,188 - BridgeSecurity - WARNING - SMTP not configured. OTP will be logged to console.
+2026-01-02 19:55:14,565 - BridgeSecurity - WARNING - SMTP not configured. OTP will be logged to console.
+2026-01-02 19:57:05,105 - BridgeSecurity - INFO - OTP sent successfully to aneeshprabu2510@gmail.com
+2026-01-02 19:57:14,560 - BridgeSecurity - INFO - USB Monitor started.
+2026-01-02 19:57:14,611 - BridgeSecurity - INFO - Listening for USB events...
+2026-01-02 19:57:17,582 - BridgeSecurity - INFO - USB Ports DISABLED successfully.
+2026-01-02 19:57:18,324 - BridgeSecurity - INFO - USB Ports ENABLED successfully.

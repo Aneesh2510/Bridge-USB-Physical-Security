@@ -1,0 +1,9 @@
+{
+    "smtp_email": "aneeshprabu2510@gmail.com",
+    "smtp_password": "nohp nngr npic dqgx",
+    "admin_email": "aneeshprabu2510@gmail.com",
+    "risk_threshold": 75,
+    "auto_quarantine": true,
+    "sendgrid_api_key": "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",
+    "sender_email": "aneeshprabu2510@gmail.com"
+}
